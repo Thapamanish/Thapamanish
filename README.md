@@ -21,12 +21,16 @@
 
 I’m **Manish** — a software engineer from Nepal, now based in San Diego. I spent about 3.5 years building Java backend systems for enterprise carts and checkout at Target, later interned at **Google X, the Moonshot Factory**, and I’m completing my M.S. in Computer Science at San Diego State University (August 2027). I write and build at [engineerfromnepal.com](https://engineerfromnepal.com).
 
-## Selected Projects
+## Current Projects
 
-- [BS / AD Date Picker](https://github.com/Thapamanish/bs-ad-datepicker) · TypeScript date picker and conversion library for Gregorian and Bikram Sambat calendars.
-- [Machine Unlearning](https://github.com/Thapamanish/machine-unlearning) · Empirical study of class-aware label repair and minority-class recall.
-- [Breakout DQN](https://github.com/Thapamanish/breakout-dqn) · Reinforcement learning course project with a trained agent and recorded evaluation.
-- [GitHub Repository Organizer](https://github.com/Thapamanish/github-repo-organizer) · Reusable playbook for reviewing and documenting repositories.
+- [BS / AD Date Picker](https://github.com/Thapamanish/bs-ad-datepicker) · TypeScript date picker and converter for Bikram Sambat and Gregorian calendars. [Try the demo](https://thapamanish.github.io/bs-ad-datepicker/demo/).
+- [GitHub Repository Organizer](https://github.com/Thapamanish/github-repo-organizer) · A playbook and templates for reviewing a GitHub portfolio and showcasing retired projects.
+- [NeetCode Submissions](https://github.com/Thapamanish/neetcode-submissions) · A Java practice log synced from NeetCode.
+
+## Selected Archives
+
+- [Machine Unlearning](https://github.com/Thapamanish/machine-unlearning) · Research on class-aware label repair and minority-class recall, with a report and saved results.
+- [Breakout DQN](https://github.com/Thapamanish/breakout-dqn) · Reinforcement learning coursework with a trained checkpoint and recorded gameplay.
 
 ## Journey
 
@@ -37,6 +41,8 @@ I’m **Manish** — a software engineer from Nepal, now based in San Diego. I s
     <img src="./assets/journey.svg" width="900" alt="Animated path from Nepal to Target, SDSU, Google X the Moonshot Factory, and what comes next">
   </picture>
 </p>
+
+The animations on this page come from the [profile asset generator](https://github.com/Thapamanish/profile-assets-generator).
 
 ## Stack
 
