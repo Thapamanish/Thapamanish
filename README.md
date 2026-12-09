@@ -21,6 +21,13 @@
 
 I’m **Manish** — a software engineer from Nepal, now based in San Diego. I spent about 3.5 years building Java backend systems for enterprise carts and checkout at Target, later interned at **Google X, the Moonshot Factory**, and I’m completing my M.S. in Computer Science at San Diego State University (August 2027). I write and build at [engineerfromnepal.com](https://engineerfromnepal.com).
 
+## Selected Projects
+
+- [BS / AD Date Picker](https://github.com/Thapamanish/bs-ad-datepicker) · TypeScript date picker and conversion library for Gregorian and Bikram Sambat calendars.
+- [Machine Unlearning](https://github.com/Thapamanish/machine-unlearning) · Empirical study of class-aware label repair and minority-class recall.
+- [Breakout DQN](https://github.com/Thapamanish/breakout-dqn) · Reinforcement learning course project with a trained agent and recorded evaluation.
+- [GitHub Repository Organizer](https://github.com/Thapamanish/github-repo-organizer) · Reusable playbook for reviewing and documenting repositories.
+
 ## Journey
 
 <p align="center">
